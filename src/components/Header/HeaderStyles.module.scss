@@ -1,0 +1,20 @@
+@use "@/styles/variables" as vars;
+@use "@/styles/mixins" as mixins;
+
+.header {
+  height: 8vh;
+  background-color: vars.$color-blue;
+  @include mixins.border();
+  @include mixins.padding();
+  @include mixins.flex();
+  border-left: none;
+  border-right: none;
+}
+
+.logoWrapper {
+  width: 100%;
+}
+
+.logoImage {
+  width: 50px;
+}
