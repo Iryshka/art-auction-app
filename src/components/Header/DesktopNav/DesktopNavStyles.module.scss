@@ -1,0 +1,27 @@
+@use "@/styles/variables" as vars;
+@use "@/styles/mixins" as mixins;
+
+.navWrapper {
+  height: 8vh;
+  width: 100%;
+}
+
+.nav {
+  @include mixins.flex(row, flex-start, center);
+  height: 100%;
+}
+
+.navList {
+  @include mixins.flex(row, center);
+  gap: 10px;
+  list-style: none;
+}
+
+.navItem {
+}
+
+.navLink {
+  text-decoration: none;
+  color: vars.$color-off-black;
+  font-weight: bold;
+}
