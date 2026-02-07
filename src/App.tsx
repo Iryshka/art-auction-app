@@ -1,10 +1,13 @@
-import Header from "./components/Header/Header";
+import Header from './components/Header/Header';
+import { Outlet } from 'react-router-dom';
 
 function App() {
   return (
     <>
       <Header />
-      I'm an auction app
+      <main>
+        <Outlet />
+      </main>
     </>
   );
 }

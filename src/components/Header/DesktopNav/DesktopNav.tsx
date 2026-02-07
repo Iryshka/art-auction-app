@@ -1,4 +1,4 @@
-import { Link } from 'react-router';
+import { NavLink } from 'react-router-dom';
 import DesktopNavStyles from '@/components/Header/DesktopNav/DesktopNavStyles.module.scss';
 
 export default function DesktopNav() {
@@ -7,19 +7,54 @@ export default function DesktopNav() {
       <nav className={DesktopNavStyles.nav}>
         <ul className={DesktopNavStyles.navList}>
           <li className={DesktopNavStyles.navItem}>
-            <Link className={DesktopNavStyles.navLink} to="/auction">
+            <NavLink
+              to="/"
+              className={({ isActive }) =>
+                isActive
+                  ? `${DesktopNavStyles.navLink} ${DesktopNavStyles.active}`
+                  : DesktopNavStyles.navLink
+              }
+            >
+              Home
+            </NavLink>
+          </li>
+          <li className={DesktopNavStyles.navItem}>
+            <NavLink
+              to="/auction"
+              className={({ isActive }) =>
+                isActive
+                  ? `${DesktopNavStyles.navLink} ${DesktopNavStyles.active}`
+                  : DesktopNavStyles.navLink
+              }
+            >
               Auction
-            </Link>
+            </NavLink>
           </li>
+
           <li className={DesktopNavStyles.navItem}>
-            <Link className={DesktopNavStyles.navLink} to="/about">
+            <NavLink
+              to="/about"
+              className={({ isActive }) =>
+                isActive
+                  ? `${DesktopNavStyles.navLink} ${DesktopNavStyles.active}`
+                  : DesktopNavStyles.navLink
+              }
+            >
               About
-            </Link>
+            </NavLink>
           </li>
+
           <li className={DesktopNavStyles.navItem}>
-            <Link className={DesktopNavStyles.navLink} to="/contact">
+            <NavLink
+              to="/contact"
+              className={({ isActive }) =>
+                isActive
+                  ? `${DesktopNavStyles.navLink} ${DesktopNavStyles.active}`
+                  : DesktopNavStyles.navLink
+              }
+            >
               Contact
-            </Link>
+            </NavLink>
           </li>
         </ul>
       </nav>
