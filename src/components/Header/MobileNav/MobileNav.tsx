@@ -2,10 +2,16 @@ import MobileNavStyles from '@/components/Header/MobileNav/MobileNavStyles.modul
 import { NavLink } from 'react-router-dom';
 
 export default function MobileNav({ isOpen }) {
-  if (!isOpen) return null;
+  // if (!isOpen) return null;
 
   return (
-    <div className={MobileNavStyles.navWrapper}>
+    <div
+      className={
+        isOpen
+          ? `${MobileNavStyles.navWrapper} ${MobileNavStyles.open}`
+          : MobileNavStyles.navWrapper
+      }
+    >
       <nav className={MobileNavStyles.nav}>
         <ul className={MobileNavStyles.navList}>
           <li className={MobileNavStyles.navItem}>

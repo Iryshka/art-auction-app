@@ -4,11 +4,16 @@
 .navWrapper {
   position: fixed;
   top: 0;
-  left: 0;
+  left: -100vw;
   width: 50vw;
   height: 100vh;
+  transition: left 1s ease;
   background-color: vars.$color-blue;
   @include mixins.border();
+}
+
+.open {
+  left: 0;
 }
 
 .nav {
