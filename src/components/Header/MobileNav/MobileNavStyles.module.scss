@@ -1,0 +1,22 @@
+@use "@/styles/variables" as vars;
+@use "@/styles/mixins" as mixins;
+
+.navWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 50vw;
+  height: 100vh;
+  background-color: vars.$color-blue;
+  @include mixins.border();
+}
+
+.nav {
+  @include mixins.flex();
+  height: 100vh;
+}
+
+.navList {
+  @include mixins.flex(column, center, space-around);
+  gap: 50px;
+}

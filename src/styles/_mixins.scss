@@ -7,10 +7,6 @@
   align-items: $align;
 }
 
-@mixin border-style($width: 3px, $color: vars.$color-off-black) {
-  border: $width solid $color;
-}
-
 @mixin border($width: 3px, $color: vars.$color-off-black) {
   border: $width solid $color;
 }
